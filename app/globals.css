@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 0, 0, 0;
+}
+
+body {
+  color: #fff;
+  background: #000;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+  border-radius: 0px;
+  /* Industrial feel */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CCFF00;
+  /* Acid Green */
+}
+
+/* Premium Selection Styles - Adrenaline Mode */
+::selection {
+  background: #CCFF00;
+  color: #000;
+}
